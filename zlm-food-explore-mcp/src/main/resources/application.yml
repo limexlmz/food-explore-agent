@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: zlm-food-explore-mcp
+  profiles:
+    active: stdio,local
+server:
+  port: 8127
