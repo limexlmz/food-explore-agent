@@ -73,7 +73,6 @@ AI 美食探索智能体是一个面向美食发现、餐厅推荐、饮食偏�
 - Lombok
 - Knife4j / OpenAPI
 - Spring AI
-- LangChain4j
 - Tool Calling
 - SSE 流式响应
 - MCP
